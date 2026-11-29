@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T11:56:52.053715+00:00",
+  "updated_at": "2026-11-29T12:07:28.983240+00:00",
   "ars_per_usd": 1695.0,
   "ars_source": "DolarHoy - dólar blue venta",
-  "pyg_per_usd": 6417.121486,
-  "brl_per_usd": 5.58411,
+  "pyg_per_usd": 6417.093105,
+  "brl_per_usd": 5.586927,
   "markup_percent": 40.0,
   "max_products": 200,
   "products": [
@@ -18,8 +18,8 @@
       "image_url": "",
       "source_price": 6527976.0,
       "source_currency": "PYG",
-      "price_usd": 1424.18,
-      "price_ars": 2413985,
+      "price_usd": 1424.19,
+      "price_ars": 2414002,
       "stock_available": true,
       "featured": true,
       "price_is_snapshot": true,
@@ -41,8 +41,8 @@
       "image_url": "",
       "source_price": 5482070.0,
       "source_currency": "PYG",
-      "price_usd": 1196.0,
-      "price_ars": 2027220,
+      "price_usd": 1196.01,
+      "price_ars": 2027237,
       "stock_available": true,
       "featured": false,
       "price_is_snapshot": true,
@@ -249,21 +249,21 @@
       "updated_at": "2026-11-13T11:10:33.525761+00:00"
     },
     {
-      "id": "e9bf9dadd41a46e8",
+      "id": "67543959023f7ec7",
       "name": "CONSOLA NINTENDO SWITCH 2 256GB AMERICANO",
       "brand": "",
-      "description": "-6 % CONSOLA NINTENDO SWITCH 2 256GB AMERICANO Gs. 4.054.000 Gs. 3.824.000",
+      "description": "Más vendido en Electrónicos CONSOLA NINTENDO SWITCH 2 256GB AMERICANO Gs. 3.943.000",
       "category": "Gaming",
       "provider": "Shopping China",
-      "source_url": "https://www.shoppingchina.com.py/producto/consola-nintendo-switch-2-256gb-americano-991475",
-      "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBejNxRXc9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--8378a64102c3908565f1ef0dbcb85577cb7bcb0f/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/991475.jpg",
-      "source_price": 4054000.0,
+      "source_url": "https://www.shoppingchina.com.py/mas-vendidos?sectors=%5B%22electronica%22%5D",
+      "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTMwNTE0OSwicHVyIjoiYmxvYl9pZCJ9fQ==--c37443c34b04fbcdc4de3398415c4028ffbc52fc/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpbGwiOlsyMDAsMjAwLHsiZ3Jhdml0eSI6IkNlbnRlciJ9XX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--1e2f07a1a5de31ddba7e3c89e847790f7c2f664f/991475.jpg",
+      "source_price": 3943000.0,
       "source_currency": "PYG",
-      "price_usd": 884.45,
-      "price_ars": 1499143,
+      "price_usd": 860.23,
+      "price_ars": 1458090,
       "stock_available": null,
       "featured": false,
-      "updated_at": "2026-11-15T11:07:54.700602+00:00"
+      "updated_at": "2026-11-29T12:07:17.774936+00:00"
     },
     {
       "id": "f0b71e4a0798c029",
@@ -300,8 +300,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBN0VFSEE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--5e9a6d1f5191d11712b6c4be4cb86fec7dfa0ec9/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/1119728.jpg",
       "source_price": 6244000.0,
       "source_currency": "PYG",
-      "price_usd": 1362.23,
-      "price_ars": 2308980,
+      "price_usd": 1362.24,
+      "price_ars": 2308997,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-12T11:26:29.617636+00:00"
@@ -321,7 +321,7 @@
       "price_ars": 32544,
       "stock_available": true,
       "featured": false,
-      "updated_at": "2026-11-28T11:56:30.196239+00:00"
+      "updated_at": "2026-11-29T12:07:02.665712+00:00"
     },
     {
       "id": "62615b592ec8c937",
@@ -406,7 +406,7 @@
       "price_ars": 67664,
       "stock_available": true,
       "featured": false,
-      "updated_at": "2026-11-28T11:56:30.205494+00:00"
+      "updated_at": "2026-11-29T12:07:02.682486+00:00"
     },
     {
       "id": "6d3ae4542e50499f",
@@ -423,7 +423,7 @@
       "price_ars": 627167,
       "stock_available": true,
       "featured": false,
-      "updated_at": "2026-11-28T11:56:30.208033+00:00"
+      "updated_at": "2026-11-29T12:07:02.687197+00:00"
     },
     {
       "id": "0019d4397e5b1d9b",
@@ -453,8 +453,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeFJ6RkE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--ba1f30af8b08efc4b4fde6ee5871139084d1986b/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/924669.jpg",
       "source_price": 8078000.0,
       "source_currency": "PYG",
-      "price_usd": 1762.35,
-      "price_ars": 2987183,
+      "price_usd": 1762.36,
+      "price_ars": 2987200,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-06T11:02:51.231284+00:00"
@@ -661,7 +661,7 @@
       "price_ars": 6661,
       "stock_available": true,
       "featured": false,
-      "updated_at": "2026-11-28T11:56:34.189147+00:00"
+      "updated_at": "2026-11-29T12:07:07.484650+00:00"
     },
     {
       "id": "4c0b2b63291ee3ae",
@@ -1405,8 +1405,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBN3ltR3c9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--f71e06dbf4c3f81123a41ee1faf02a1524715538/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/1088431.jpg",
       "source_price": 4896000.0,
       "source_currency": "PYG",
-      "price_usd": 1068.14,
-      "price_ars": 1810497,
+      "price_usd": 1068.15,
+      "price_ars": 1810514,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-15T11:07:49.983057+00:00"
@@ -1422,8 +1422,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBN3VuR3c9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--deeda2db0db7468931e5454661e61b61b6757d0c/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/1088417.jpg",
       "source_price": 4896000.0,
       "source_currency": "PYG",
-      "price_usd": 1068.14,
-      "price_ars": 1810497,
+      "price_usd": 1068.15,
+      "price_ars": 1810514,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-15T11:07:49.983401+00:00"
@@ -1456,8 +1456,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBMVBJQVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--e467297ce06572a5d897698de2b0bdccda218356/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/785702.jpg",
       "source_price": 3973000.0,
       "source_currency": "PYG",
-      "price_usd": 866.77,
-      "price_ars": 1469175,
+      "price_usd": 866.78,
+      "price_ars": 1469192,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-15T11:07:49.984221+00:00"
@@ -2102,8 +2102,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNXo2QVE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--42b0ddc729f25876c4679d4850f58735bf5e6afd/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/727738.jpg",
       "source_price": 6031000.0,
       "source_currency": "PYG",
-      "price_usd": 1315.76,
-      "price_ars": 2230213,
+      "price_usd": 1315.77,
+      "price_ars": 2230230,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-15T11:07:54.698672+00:00"
@@ -2153,8 +2153,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBeTdWR3c9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--729e41277c0daf5766b8817b32799d8ae601c092/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/1100197.jpg",
       "source_price": 4896000.0,
       "source_currency": "PYG",
-      "price_usd": 1068.14,
-      "price_ars": 1810497,
+      "price_usd": 1068.15,
+      "price_ars": 1810514,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-15T11:07:54.702390+00:00"
@@ -2238,8 +2238,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBN1Y3R1E9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--af164794f1963045e52dd9841ce2b6e74e9f270f/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/1038912.jpg",
       "source_price": 11707000.0,
       "source_currency": "PYG",
-      "price_usd": 2554.07,
-      "price_ars": 4329149,
+      "price_usd": 2554.08,
+      "price_ars": 4329166,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-15T11:07:54.705885+00:00"
@@ -2272,8 +2272,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNnV0R3c9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--be1507b6f894682c8e78e53911db8a24030f2e6a/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/1096201.jpg",
       "source_price": 13219000.0,
       "source_currency": "PYG",
-      "price_usd": 2883.94,
-      "price_ars": 4888278,
+      "price_usd": 2883.95,
+      "price_ars": 4888295,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-10-31T09:46:31.808626+00:00"
@@ -3173,8 +3173,8 @@
       "image_url": "https://shoppingchina.b-cdn.net/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBNVJ4R3c9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--3b08e57252c6b4a8d9c8a21fe6c50de702dc6760/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBPZ2wzWldKd09oTnlaWE5wZW1WZmRHOWZabWxzYkZzSWFRSElhUUhJZXdZNkRHZHlZWFpwZEhsSklndERaVzUwWlhJR09nWkZWQT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--5f8dd758c181ad66deae2936e69fa86c8f746658/1064478.jpg",
       "source_price": 7797000.0,
       "source_currency": "PYG",
-      "price_usd": 1701.04,
-      "price_ars": 2883263,
+      "price_usd": 1701.05,
+      "price_ars": 2883280,
       "stock_available": null,
       "featured": false,
       "updated_at": "2026-11-14T10:37:06.926070+00:00"
