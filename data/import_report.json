@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-14T19:32:26.273929+00:00",
+  "updated_at": "2026-12-15T23:23:06.177411+00:00",
   "exchange_rates": {
-    "ARS": "1700",
+    "ARS": "1705",
     "ARS_source": "DolarHoy - dólar blue venta",
-    "PYG_per_USD": "6306.515091",
-    "BRL_per_USD": "5.743835"
+    "PYG_per_USD": "6303.229978",
+    "BRL_per_USD": "5.762772"
   },
-  "total_products_extracted": 48,
+  "total_products_extracted": 50,
   "total_products_in_catalog": 200,
   "max_products": 200,
   "products_with_images": 191,
@@ -59,7 +59,7 @@
       "pages_checked": 12,
       "pages_loaded": 12,
       "pages_blocked": 0,
-      "products_found": 48,
+      "products_found": 50,
       "status": "ok",
       "details": []
     }
