@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T10:14:23.479598+00:00",
+  "updated_at": "2026-12-27T10:28:12.762308+00:00",
   "ars_per_usd": 1705.0,
   "ars_source": "DolarHoy - dólar blue venta",
-  "pyg_per_usd": 6187.508806,
-  "brl_per_usd": 5.648182,
+  "pyg_per_usd": 6187.509056,
+  "brl_per_usd": 5.648306,
   "markup_percent": 40.0,
   "max_products": 200,
   "products": [
@@ -321,7 +321,7 @@
       "price_ars": 32412,
       "stock_available": true,
       "featured": false,
-      "updated_at": "2026-12-26T10:13:59.792211+00:00"
+      "updated_at": "2026-12-27T10:27:47.295476+00:00"
     },
     {
       "id": "62615b592ec8c937",
@@ -406,7 +406,7 @@
       "price_ars": 67893,
       "stock_available": true,
       "featured": false,
-      "updated_at": "2026-12-26T10:13:59.809619+00:00"
+      "updated_at": "2026-12-27T10:27:47.311611+00:00"
     },
     {
       "id": "6d3ae4542e50499f",
@@ -661,7 +661,7 @@
       "price_ars": 6939,
       "stock_available": true,
       "featured": false,
-      "updated_at": "2026-12-26T10:14:04.116173+00:00"
+      "updated_at": "2026-12-27T10:27:51.958446+00:00"
     },
     {
       "id": "4c0b2b63291ee3ae",
