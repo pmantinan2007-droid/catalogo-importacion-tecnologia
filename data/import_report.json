@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T11:12:47.546696+00:00",
+  "updated_at": "2027-01-01T11:19:59.265526+00:00",
   "exchange_rates": {
     "ARS": "1715",
     "ARS_source": "DolarHoy - dólar blue venta",
-    "PYG_per_USD": "6195.288712",
-    "BRL_per_USD": "5.685033"
+    "PYG_per_USD": "6208.904713",
+    "BRL_per_USD": "5.71724"
   },
   "total_products_extracted": 44,
   "total_products_in_catalog": 200,
